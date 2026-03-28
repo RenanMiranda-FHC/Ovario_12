@@ -17,6 +17,11 @@
     gap: 36px;
   }
 
+  .fatores-risco-textos p {
+    font-size: 15px;
+    line-height: 1.36;
+  }
+
   .evidencias-conteudo {
     grid-template-columns: 420px minmax(0, 1fr);
     gap: 34px;
@@ -71,6 +76,11 @@
 
   .fatores-risco-textos {
     max-width: 100%;
+  }
+
+  .fatores-risco-textos p {
+    font-size: 15px;
+    line-height: 1.36;
   }
 
   .secao-evidencias {
@@ -167,7 +177,8 @@
   }
 
   .fatores-risco-textos p {
-    font-size: 17px;
+    font-size: 15px;
+    line-height: 1.36;
   }
 
   .aviso-evidencia {
@@ -428,6 +439,9 @@
 
   .cabecalho-principal {
     min-height: var(--altura-cabecalho);
+    background-image: url("../assets/header-mobile.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
     background-position: 66% center;
   }
 
@@ -439,17 +453,21 @@
   }
 
   .cabecalho-conteudo {
-    max-width: 100%;
+    max-width: 350px;
   }
 
   .cabecalho-conteudo h1 {
-    font-size: 22px;
-    line-height: 1.14;
+    margin-bottom: 14px;
+    font-size: 34px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
   }
 
   .cabecalho-conteudo p {
-    font-size: 17px;
-    line-height: 1.22;
+    max-width: 320px;
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 400;
   }
 
   .secao-fatores-risco,
@@ -481,6 +499,7 @@
   }
 
   .aviso-evidencia {
+    flex-direction: column;
     align-items: flex-start;
     margin-bottom: 28px;
     padding: 16px 18px;
@@ -500,15 +519,32 @@
   }
 
   .menu-evidencias {
-    gap: 12px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0 2px 6px;
+    margin: 0 -2px;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .menu-evidencias::-webkit-scrollbar {
+    display: none;
   }
 
   .menu-evidencias-item {
+    flex: 0 0 auto;
+    width: max-content;
     min-height: 48px;
-    padding: 10px 16px 10px 40px;
+    min-width: 0;
+    padding: 10px 18px 10px 42px;
     border-radius: 12px;
     font-size: 15px;
     line-height: 1.24;
+    scroll-snap-align: start;
   }
 
   .menu-evidencias-item::before {
@@ -518,7 +554,7 @@
 
   .caixa-evidencia,
   .caixa-evidencia.caixa-evidencia-abordagens-ativa {
-    padding: 18px 16px 20px;
+    padding: 33px;
     border-radius: 14px;
   }
 
@@ -587,21 +623,29 @@
   }
 
   .cabecalho-principal {
-    background-position: 70% center;
+    background-position: center center;
   }
 
   .cabecalho-principal .estrutura {
-    padding-top: 28px;
-    padding-bottom: 28px;
+    align-items: center;
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
+
+  .cabecalho-conteudo {
+    max-width: 280px;
   }
 
   .cabecalho-conteudo h1 {
-    margin-bottom: 8px;
-    font-size: 19px;
+    margin-bottom: 16px;
+    font-size: 30px;
+    line-height: 1.08;
   }
 
   .cabecalho-conteudo p {
-    font-size: 15px;
+    max-width: 265px;
+    font-size: 16px;
+    line-height: 1.25;
   }
 
   .secao-fatores-risco,
@@ -643,13 +687,14 @@
 
   .menu-evidencias-item {
     min-height: 46px;
+    min-width: 0;
     padding: 10px 14px 10px 36px;
     font-size: 14px;
   }
 
   .caixa-evidencia,
   .caixa-evidencia.caixa-evidencia-abordagens-ativa {
-    padding: 16px 14px 18px;
+    padding: 33px;
   }
 
   .caixa-evidencia ul {
@@ -691,21 +736,34 @@
 @media (max-width: 393px) {
   :root {
     --respiro-lateral: 16px;
-    --altura-cabecalho: 420px;
+    --altura-cabecalho: 406px;
   }
 
   .cabecalho-principal {
-    background-position: 72% center;
+    background-position: center center;
+  }
+
+  .cabecalho-principal .estrutura {
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .cabecalho-conteudo {
+    max-width: 258px;
   }
 
   .cabecalho-conteudo h1 {
-    font-size: 18px;
-    line-height: 1.16;
+    margin-bottom: 14px;
+    font-size: 26px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
   }
 
   .cabecalho-conteudo p {
     font-size: 14px;
-    line-height: 1.24;
+    line-height: 1.25;
+    max-width: 244px;
   }
 
   .fatores-risco-titulo,
@@ -732,6 +790,7 @@
   }
 
   .menu-evidencias-item {
+    min-width: 0;
     padding: 10px 12px 10px 34px;
   }
 
@@ -742,7 +801,7 @@
 
   .caixa-evidencia,
   .caixa-evidencia.caixa-evidencia-abordagens-ativa {
-    padding: 14px 12px 16px;
+    padding: 33px;
   }
 
   .abordagem-topo,

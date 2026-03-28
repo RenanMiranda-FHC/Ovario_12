@@ -262,7 +262,6 @@ img {
 }
 
 .caixa-evidencia {
-  min-height: 316px;
   padding: 24px 26px 28px;
   border-radius: 18px;
   background: var(--cor-fundo-cartao);
