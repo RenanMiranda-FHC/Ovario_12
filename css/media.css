@@ -1,0 +1,771 @@
+@media (max-width: 1300px) {
+  :root {
+    --respiro-lateral: 88px;
+  }
+
+  .cabecalho-conteudo {
+    max-width: 760px;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    font-size: 37px;
+  }
+
+  .fatores-risco-grid {
+    grid-template-columns: minmax(0, 1fr) 560px;
+    gap: 36px;
+  }
+
+  .evidencias-conteudo {
+    grid-template-columns: 420px minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  .aviso-evidencia {
+    padding: 18px 36px 18px 128px;
+  }
+
+  .aviso-evidencia p {
+    max-width: 760px;
+    font-size: 20px;
+  }
+
+  .teste-germinativo-grid {
+    gap: 42px;
+  }
+}
+
+@media (max-width: 1200px) {
+  :root {
+    --respiro-lateral: 72px;
+  }
+
+  .cabecalho-principal .estrutura {
+    padding-top: 40px;
+    padding-bottom: 34px;
+  }
+
+  .cabecalho-conteudo h1 {
+    font-size: 31px;
+  }
+
+  .cabecalho-conteudo p {
+    font-size: 23px;
+  }
+
+  .secao-fatores-risco {
+    padding: 58px 0 64px;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    margin-bottom: 30px;
+    font-size: 35px;
+  }
+
+  .fatores-risco-grid {
+    grid-template-columns: minmax(0, 1fr) 520px;
+    gap: 32px;
+  }
+
+  .fatores-risco-textos {
+    max-width: 100%;
+  }
+
+  .secao-evidencias {
+    padding: 56px 0 72px;
+  }
+
+  .aviso-evidencia {
+    gap: 22px;
+    margin-bottom: 54px;
+    padding: 18px 30px 18px 88px;
+  }
+
+  .evidencias-conteudo {
+    grid-template-columns: 390px minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .menu-evidencias {
+    gap: 24px;
+  }
+
+  .menu-evidencias-item {
+    min-height: 56px;
+    font-size: 17px;
+  }
+
+  .caixa-evidencia {
+    padding: 22px 24px 24px;
+  }
+
+  .caixa-evidencia h3,
+  .caixa-evidencia p,
+  .caixa-evidencia li {
+    font-size: 17px;
+  }
+
+  .abordagem-grid {
+    grid-template-columns: 150px 1fr 92px 1fr;
+    gap: 16px;
+  }
+
+  .abordagem-titulo,
+  .abordagem-texto {
+    font-size: 15px;
+  }
+
+  .abordagem-seta::before {
+    width: 66px;
+    height: 23px;
+  }
+
+  .secao-teste-germinativo {
+    padding: 54px 0 76px;
+  }
+
+  .teste-germinativo-grid {
+    gap: 38px;
+  }
+
+  .teste-germinativo-textos p {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --respiro-lateral: 56px;
+  }
+
+  .cabecalho-principal {
+    background-position: 58% center;
+  }
+
+  .cabecalho-conteudo {
+    max-width: 680px;
+  }
+
+  .cabecalho-conteudo h1 {
+    font-size: 29px;
+  }
+
+  .cabecalho-conteudo p {
+    font-size: 21px;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    font-size: 33px;
+  }
+
+  .fatores-risco-grid {
+    grid-template-columns: minmax(0, 1fr) 470px;
+    gap: 28px;
+  }
+
+  .fatores-risco-textos p {
+    font-size: 17px;
+  }
+
+  .aviso-evidencia {
+    padding: 18px 26px 18px 60px;
+  }
+
+  .aviso-evidencia p {
+    font-size: 18px;
+  }
+
+  .evidencias-conteudo {
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .menu-evidencias-item {
+    padding: 10px 20px 10px 48px;
+  }
+
+  .menu-evidencias-item::before {
+    left: 9px;
+  }
+
+  .caixa-evidencia {
+    min-height: 300px;
+    padding: 20px 22px 22px;
+  }
+
+  .caixa-evidencia h3,
+  .caixa-evidencia p,
+  .caixa-evidencia li {
+    font-size: 16px;
+  }
+
+  .caixa-evidencia ul {
+    padding-left: 24px;
+  }
+
+  .abordagem-grid {
+    grid-template-columns: 136px 1fr 82px 1fr;
+    gap: 14px;
+  }
+
+  .abordagem-topo,
+  .abordagem-seta-brca,
+  .abordagem-seta-texto {
+    font-size: 13px;
+  }
+
+  .teste-germinativo-grid {
+    gap: 34px;
+  }
+
+  .teste-germinativo-textos p {
+    margin-bottom: 22px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --respiro-lateral: 48px;
+  }
+
+  .cabecalho-principal {
+    min-height: 292px;
+    background-position: 60% center;
+  }
+
+  .cabecalho-principal .estrutura {
+    min-height: 292px;
+    padding-top: 34px;
+    padding-bottom: 30px;
+  }
+
+  .cabecalho-conteudo h1 {
+    font-size: 27px;
+  }
+
+  .cabecalho-conteudo p {
+    font-size: 20px;
+  }
+
+  .secao-fatores-risco {
+    padding: 52px 0 58px;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    font-size: 31px;
+  }
+
+  .fatores-risco-grid {
+    grid-template-columns: minmax(0, 1fr) 420px;
+    gap: 24px;
+  }
+
+  .secao-evidencias {
+    padding: 52px 0 68px;
+  }
+
+  .aviso-evidencia {
+    min-height: 78px;
+    margin-bottom: 44px;
+    padding: 16px 22px 16px 40px;
+  }
+
+  .aviso-evidencia-icone {
+    width: 48px;
+    height: 48px;
+    font-size: 30px;
+  }
+
+  .evidencias-conteudo {
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .menu-evidencias {
+    gap: 20px;
+  }
+
+  .menu-evidencias-item {
+    min-height: 54px;
+    padding: 10px 18px 10px 44px;
+    font-size: 16px;
+  }
+
+  .menu-evidencias-item::before {
+    width: 4px;
+    height: 28px;
+  }
+
+  .caixa-evidencia.caixa-evidencia-abordagens-ativa {
+    padding: 18px 16px;
+  }
+
+  .abordagem-item {
+    padding: 8px 0 16px;
+  }
+
+  .abordagem-grid {
+    grid-template-columns: 124px 1fr 76px 1fr;
+    gap: 12px;
+  }
+
+  .abordagem-seta::before {
+    width: 58px;
+    height: 20px;
+    margin-bottom: 10px;
+  }
+
+  .teste-germinativo-grid {
+    gap: 30px;
+  }
+
+  .teste-germinativo-textos p {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .secao-referencias {
+    padding: 56px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --respiro-lateral: 32px;
+  }
+
+  .cabecalho-principal {
+    min-height: 276px;
+    background-position: 64% center;
+  }
+
+  .cabecalho-principal .estrutura {
+    min-height: 276px;
+  }
+
+  .cabecalho-conteudo {
+    max-width: 620px;
+  }
+
+  .cabecalho-conteudo h1 {
+    font-size: 25px;
+  }
+
+  .cabecalho-conteudo p {
+    font-size: 18px;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    font-size: 29px;
+    line-height: 1.14;
+  }
+
+  .fatores-risco-grid,
+  .teste-germinativo-grid,
+  .evidencias-conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .fatores-risco-grid {
+    gap: 24px;
+  }
+
+  .fatores-risco-imagem {
+    max-width: 640px;
+  }
+
+  .aviso-evidencia {
+    gap: 18px;
+    margin-bottom: 34px;
+    padding: 16px 18px 16px 22px;
+  }
+
+  .aviso-evidencia p {
+    max-width: none;
+    font-size: 17px;
+  }
+
+  .menu-evidencias {
+    gap: 16px;
+  }
+
+  .menu-evidencias-item {
+    min-height: 52px;
+  }
+
+  .caixa-evidencia {
+    min-height: auto;
+  }
+
+  .abordagem-grid {
+    grid-template-columns: 132px 1fr 90px 1fr;
+  }
+
+  .teste-germinativo-grid {
+    gap: 26px;
+  }
+
+  .teste-germinativo-imagem {
+    max-width: 640px;
+  }
+
+  .referencias-lista {
+    padding-left: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --respiro-lateral: 24px;
+    --altura-cabecalho: 360px;
+  }
+
+  .cabecalho-principal {
+    min-height: var(--altura-cabecalho);
+    background-position: 66% center;
+  }
+
+  .cabecalho-principal .estrutura {
+    min-height: var(--altura-cabecalho);
+    align-items: flex-end;
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+  .cabecalho-conteudo {
+    max-width: 100%;
+  }
+
+  .cabecalho-conteudo h1 {
+    font-size: 22px;
+    line-height: 1.14;
+  }
+
+  .cabecalho-conteudo p {
+    font-size: 17px;
+    line-height: 1.22;
+  }
+
+  .secao-fatores-risco,
+  .secao-evidencias,
+  .secao-teste-germinativo,
+  .secao-referencias {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    margin-bottom: 24px;
+    font-size: 25px;
+    line-height: 1.16;
+    letter-spacing: -0.01em;
+  }
+
+  .fatores-risco-textos p,
+  .teste-germinativo-textos p {
+    margin-bottom: 20px;
+    font-size: 15px;
+    line-height: 1.42;
+  }
+
+  .fatores-risco-imagem,
+  .teste-germinativo-imagem {
+    max-width: none;
+  }
+
+  .aviso-evidencia {
+    align-items: flex-start;
+    margin-bottom: 28px;
+    padding: 16px 18px;
+    border-radius: 12px;
+  }
+
+  .aviso-evidencia-icone {
+    width: 42px;
+    height: 42px;
+    border-width: 3px;
+    font-size: 26px;
+  }
+
+  .aviso-evidencia p {
+    font-size: 16px;
+    line-height: 1.28;
+  }
+
+  .menu-evidencias {
+    gap: 12px;
+  }
+
+  .menu-evidencias-item {
+    min-height: 48px;
+    padding: 10px 16px 10px 40px;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 1.24;
+  }
+
+  .menu-evidencias-item::before {
+    left: 8px;
+    height: 24px;
+  }
+
+  .caixa-evidencia,
+  .caixa-evidencia.caixa-evidencia-abordagens-ativa {
+    padding: 18px 16px 20px;
+    border-radius: 14px;
+  }
+
+  .caixa-evidencia h3,
+  .caixa-evidencia p,
+  .caixa-evidencia li {
+    font-size: 15px;
+    line-height: 1.42;
+  }
+
+  .caixa-evidencia p {
+    margin-bottom: 18px;
+  }
+
+  .caixa-evidencia li + li {
+    margin-top: 14px;
+  }
+
+  .abordagem-item {
+    padding: 8px 0 14px;
+  }
+
+  .abordagem-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .abordagem-seta,
+  .abordagem-seta-sem-linha {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .abordagem-seta::before {
+    width: 54px;
+    height: 18px;
+    margin-bottom: 8px;
+  }
+
+  .abordagem-seta-texto {
+    max-width: 100%;
+  }
+
+  .referencias-siglas p,
+  .referencias-titulo,
+  .referencias-lista li {
+    font-size: 13px;
+    line-height: 1.24;
+  }
+
+  .referencias-lista {
+    margin-bottom: 24px;
+    padding-left: 22px;
+  }
+
+  .referencias-rodape p {
+    font-size: 11px;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --respiro-lateral: 18px;
+    --altura-cabecalho: 400px;
+  }
+
+  .cabecalho-principal {
+    background-position: 70% center;
+  }
+
+  .cabecalho-principal .estrutura {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .cabecalho-conteudo h1 {
+    margin-bottom: 8px;
+    font-size: 19px;
+  }
+
+  .cabecalho-conteudo p {
+    font-size: 15px;
+  }
+
+  .secao-fatores-risco,
+  .secao-evidencias,
+  .secao-teste-germinativo,
+  .secao-referencias {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    margin-bottom: 20px;
+    font-size: 22px;
+  }
+
+  .fatores-risco-textos p,
+  .teste-germinativo-textos p,
+  .caixa-evidencia h3,
+  .caixa-evidencia p,
+  .caixa-evidencia li {
+    font-size: 14px;
+  }
+
+  .aviso-evidencia {
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .aviso-evidencia-icone {
+    width: 38px;
+    height: 38px;
+    font-size: 22px;
+  }
+
+  .aviso-evidencia p {
+    font-size: 14px;
+  }
+
+  .menu-evidencias-item {
+    min-height: 46px;
+    padding: 10px 14px 10px 36px;
+    font-size: 14px;
+  }
+
+  .caixa-evidencia,
+  .caixa-evidencia.caixa-evidencia-abordagens-ativa {
+    padding: 16px 14px 18px;
+  }
+
+  .caixa-evidencia ul {
+    padding-left: 20px;
+  }
+
+  .abordagem-topo,
+  .abordagem-titulo,
+  .abordagem-texto,
+  .abordagem-seta-brca,
+  .abordagem-seta-texto {
+    font-size: 12px;
+  }
+
+  .abordagem-seta-sem-linha {
+    font-size: 26px;
+  }
+
+  .abordagem-seta::before {
+    width: 48px;
+    height: 16px;
+  }
+
+  .referencias-siglas p,
+  .referencias-titulo,
+  .referencias-lista li {
+    font-size: 12px;
+  }
+
+  .referencias-lista {
+    padding-left: 20px;
+  }
+
+  .referencias-rodape p {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 393px) {
+  :root {
+    --respiro-lateral: 16px;
+    --altura-cabecalho: 420px;
+  }
+
+  .cabecalho-principal {
+    background-position: 72% center;
+  }
+
+  .cabecalho-conteudo h1 {
+    font-size: 18px;
+    line-height: 1.16;
+  }
+
+  .cabecalho-conteudo p {
+    font-size: 14px;
+    line-height: 1.24;
+  }
+
+  .fatores-risco-titulo,
+  .teste-germinativo-titulo {
+    font-size: 20px;
+  }
+
+  .fatores-risco-textos p,
+  .teste-germinativo-textos p,
+  .caixa-evidencia h3,
+  .caixa-evidencia p,
+  .caixa-evidencia li {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .aviso-evidencia {
+    padding: 12px;
+  }
+
+  .aviso-evidencia p,
+  .menu-evidencias-item {
+    font-size: 13px;
+  }
+
+  .menu-evidencias-item {
+    padding: 10px 12px 10px 34px;
+  }
+
+  .menu-evidencias-item::before {
+    left: 7px;
+    height: 22px;
+  }
+
+  .caixa-evidencia,
+  .caixa-evidencia.caixa-evidencia-abordagens-ativa {
+    padding: 14px 12px 16px;
+  }
+
+  .abordagem-topo,
+  .abordagem-titulo,
+  .abordagem-texto,
+  .abordagem-seta-brca,
+  .abordagem-seta-texto {
+    font-size: 11px;
+  }
+
+  .abordagem-seta::before {
+    width: 42px;
+    height: 14px;
+  }
+
+  .referencias-siglas p,
+  .referencias-titulo,
+  .referencias-lista li {
+    font-size: 11px;
+    line-height: 1.22;
+  }
+
+  .referencias-rodape p {
+    font-size: 9px;
+  }
+}
